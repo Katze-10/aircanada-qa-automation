@@ -219,5 +219,15 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# PyCharm
+.idea/
+
 # Streamlit
 .streamlit/secrets.toml
+
+# Visual Studio Code
+.vscode/
+
+# Test execution reports (optional)
+
+
