@@ -1,4 +1,3 @@
-
 ---
 name: Bug Report
 about: Report a defect found during Air Canada website testing
