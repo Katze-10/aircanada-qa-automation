@@ -1,0 +1,6 @@
+﻿test_case_id,description,booking_reference,last_name,scenario_type,expected_result
+MB001,Submit Find a Booking with both fields empty,,,Negative,The website prevents submission or displays required-field validation messages.
+MB002,Submit a fabricated booking reference with a test surname,ZXQ123,TEST,Negative,The website reports that the booking cannot be found or displays an appropriate error.
+MB003,Submit a booking reference that is too short,AB12,TEST,Negative,The website prevents submission or displays a validation message for the invalid reference format.
+MB004,Submit a booking reference containing special characters,AB@#12,TEST,Negative,The website rejects the invalid characters or displays an appropriate validation message.
+MB005,Submit a fabricated reference with an empty last name,QWZ789,,Negative,The website prevents submission or displays a required-field validation message for the last name.
