@@ -48,15 +48,14 @@ AirCanada-Website-Testing/
 │
 ├── README.md
 ├── .gitignore
-├── flight_search_data.csv
-├── manage_booking_data.csv
+│
+└── data/
+    ├── flight_search_data.csv
+    └── manage_booking_data.csv
 │
 ├── tests/
 │   ├── test_flight_search.py
 │   └── test_manage_booking.py
-│
-├── pages/
-│   └── page_objects.py
 │
 └── reports/
 ```
