@@ -57,7 +57,7 @@ AirCanada-Website-Testing/
 │   ├── test_flight_search.py
 │   └── test_manage_booking.py
 │
-└── reports/
+└── evidence/
 ```
 
 *Note: The folder structure can be updated as the team develops the project.*
