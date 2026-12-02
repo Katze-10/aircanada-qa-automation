@@ -1,0 +1,6 @@
+﻿test_case_id,description,trip_type,origin,destination,departure_date,return_date,adults,scenario_type,expected_result
+FS001,Valid one-way flight search,One-way,YYZ,YOW,2027-01-15,,1,Positive,Search is submitted and flight results are displayed for the selected route and date.
+FS002,Valid round-trip flight search,Round-trip,YOW,YYZ,2027-02-10,2027-02-17,1,Positive,Search is submitted and results are displayed for the selected outbound and return dates.
+FS003,Flight search with empty destination,One-way,YYZ,,2027-01-20,,1,Negative,The website prevents submission or displays a validation message for the missing destination.
+FS004,Flight search with empty origin,One-way,,YOW,2027-01-22,,1,Negative,The website prevents submission or displays a validation message for the missing origin.
+FS005,Round-trip search with return date before departure date,Round-trip,YOW,YYZ,2027-03-12,2027-03-10,1,Negative,The website prevents the invalid date selection or displays a validation message.
